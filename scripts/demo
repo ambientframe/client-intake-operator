@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ ! -d node_modules ]]; then
+  ./scripts/bootstrap
+fi
+if [[ ! -f fixtures/pdfs/voss-canonical.pdf ]]; then
+  ./node_modules/.bin/tsx scripts/generate-pdfs.ts
+fi
+echo "Starting Client Intake Operator on http://127.0.0.1:3453"
+exec ./node_modules/.bin/next dev --port 3453

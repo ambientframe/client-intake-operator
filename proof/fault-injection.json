@@ -1,0 +1,9 @@
+{
+  "invariant": "no hallucinated field persisted as an authoritative or working fact",
+  "defect": "disabled DROP_UNKNOWN_EXTRACTION_KEYS so extractor extras (HOA contact) persist as fields",
+  "brokenExitCode": 1,
+  "brokenFailedAsIntended": true,
+  "restoredExitCode": 0,
+  "restoredGreen": true,
+  "brokenStderrTail": "ontain(\"hoaContact\");\n    143|     expect(rec.fields.hoaContact).toBeUndefined();\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯\n\n\n RUN  v3.2.7 /Users/tophermichael/github-portfolio/client-intake-operator\n\n ❯ tests/unit/packets.test.ts (12 tests | 1 failed | 11 skipped) 75ms\n   ↓ packet voss-canonical > extracts, conflicts budget and scope, misses phone, drops HOA hallucination\n   ↓ packet voss-canonical > refuses to approve while budget, scope, and phone are unsettled\n   ↓ packet voss-canonical > becomes authoritative only after human settles critical fields\n   ↓ packet park-aligned > agrees across form, email, and PDF and can be approved\n   ↓ packet cho-zip > does not silently prefer the valid PDF ZIP over a garbage form ZIP\n   ↓ packet reyes-vague > keeps vague budget and season start out of the job file\n   ↓ schema and hallucination > strict schema rejects extra leaf keys\n   ↓ schema and hallucination > schema-invalid budget never becomes a field value\n   × schema and hallucination > never persists a hallucinated HOA contact as a field 56ms\n     → expected [] to include 'hoaContact'\n   ↓ schema and hallucination > every persisted valued field has provenance\n   ↓ human review > reject field clears the value instead of keeping extraction\n   ↓ human review > duplicate ingest does not invent fields\n\n Test Files  1 failed (1)\n      Tests  1 failed | 11 skipped (12)\n   Start at  22:11:32\n   Duration  358ms (transform 53ms, setup 0ms, collect 110ms, tests 75ms, environment 0ms, prepare 35ms)\n\n"
+}

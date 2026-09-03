@@ -1,0 +1,16 @@
+{
+  "name": "intake_goldens",
+  "fieldCorrect": 33,
+  "fieldTotal": 33,
+  "missingDetected": 2,
+  "missingLabeled": 2,
+  "contradictionsDetected": 3,
+  "contradictionsLabeled": 3,
+  "hallucinationsPersisted": 0,
+  "hallucinationsDroppedExpected": 2,
+  "hallucinationsDroppedObserved": 2,
+  "provenanceCovered": 30,
+  "provenanceTotal": 30,
+  "errors": [],
+  "silentCritical": 0
+}
